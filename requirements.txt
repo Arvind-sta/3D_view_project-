@@ -1,0 +1,55 @@
+# AI Car 3D View Creation Platform - Requirements
+# Install with: pip install -r requirements.txt
+# Pinned to the versions verified working in the project virtualenv.
+
+# --- Django Core ---
+Django==5.2.14
+asgiref==3.11.1
+sqlparse==0.5.5
+tzdata==2026.2
+
+# --- Database ---
+psycopg2-binary==2.9.12
+dj-database-url==3.1.2
+
+# --- Environment Configuration ---
+python-dotenv==1.2.2
+
+# --- Image / Video Processing ---
+pillow==12.2.0
+opencv-python==4.13.0.92
+numpy==2.4.4
+
+# --- Static Files ---
+whitenoise==6.12.0
+
+# --- CORS Headers ---
+django-cors-headers==4.9.0
+
+# --- Authentication / Crypto ---
+PyJWT==2.12.1
+bcrypt==5.0.0
+cryptography==48.0.0
+cffi==2.0.0
+pycparser==3.0
+
+# --- Async Tasks (Celery + Redis) ---
+celery==5.6.3
+redis==7.4.0
+amqp==5.3.1
+billiard==4.2.4
+kombu==5.6.2
+vine==5.1.0
+click==8.3.3
+click-didyoumean==0.3.1
+click-plugins==1.1.1.2
+click-repl==0.3.0
+prompt_toolkit==3.0.52
+wcwidth==0.7.0
+
+# --- Utilities ---
+python-dateutil==2.9.0.post0
+six==1.17.0
+tzlocal==5.3.1
+colorama==0.4.6
+packaging==26.2
